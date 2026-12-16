@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "clean_sample_prob": 0.20,
+  "color_jitter_prob": 0.70,
+  "light_gradient_prob": 0.40,
+  "sensor_noise_prob": 0.60,
+  "distractor_patch_prob": 0.25,
+  "viewpoint_main_prob": 0.65,
+  "viewpoint_wrist_prob": 0.35,
+  "main_degrees": 12.0,
+  "main_translate": 0.10,
+  "main_scale": [0.85, 1.15],
+  "main_perspective": 0.18,
+  "wrist_degrees": 5.0,
+  "wrist_translate": 0.04,
+  "wrist_scale": [0.94, 1.06],
+  "paraphrase_prob": 0.75,
+  "state_noise_prob": 0.55,
+  "state_pos_noise_std": 0.04,
+  "state_rot_noise_std": 0.06,
+  "state_grip_noise_std": 0.005,
+  "state_pose_dropout_prob": 0.20
+}

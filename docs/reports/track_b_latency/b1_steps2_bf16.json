@@ -1,0 +1,44 @@
+{
+  "policy_path": "/home/xianchangdeng/workspace/embodied-ai/vla-robustness-lab/outputs/smolvla_libero_ddp_bf16_50k/checkpoints/050000/pretrained_model",
+  "mode": "sync_stall",
+  "num_steps": 2,
+  "bf16": true,
+  "n_action_steps": 10,
+  "latency_steps": 0,
+  "latency_ms_sim": 0,
+  "n_success": 62,
+  "n_episodes": 80,
+  "success_rate": 77.5,
+  "ci95": [
+    67.21,
+    85.27
+  ],
+  "infer_mean_ms": 42.92,
+  "infer_p50_ms": 42.44,
+  "infer_p95_ms": 45.45,
+  "chunk_hz": 23.3,
+  "effective_action_hz": 233.0,
+  "wall_s": 419.7,
+  "suites": {
+    "libero_spatial": {
+      "n_success": 16,
+      "n_episodes": 20,
+      "success_rate": 80.0
+    },
+    "libero_object": {
+      "n_success": 19,
+      "n_episodes": 20,
+      "success_rate": 95.0
+    },
+    "libero_goal": {
+      "n_success": 15,
+      "n_episodes": 20,
+      "success_rate": 75.0
+    },
+    "libero_10": {
+      "n_success": 12,
+      "n_episodes": 20,
+      "success_rate": 60.0
+    }
+  }
+}

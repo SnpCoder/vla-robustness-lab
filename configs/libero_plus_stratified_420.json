@@ -1,0 +1,2980 @@
+{
+  "seed": 42,
+  "per_suite_category": 15,
+  "categories": [
+    "Objects Layout",
+    "Camera Viewpoints",
+    "Robot Initial States",
+    "Language Instructions",
+    "Light Conditions",
+    "Background Textures",
+    "Sensor Noise"
+  ],
+  "suites": {
+    "libero_spatial": {
+      "task_ids": [
+        28,
+        47,
+        48,
+        57,
+        66,
+        70,
+        71,
+        82,
+        104,
+        111,
+        113,
+        125,
+        133,
+        170,
+        246,
+        270,
+        272,
+        299,
+        320,
+        356,
+        376,
+        385,
+        386,
+        402,
+        415,
+        427,
+        517,
+        544,
+        573,
+        582,
+        623,
+        650,
+        657,
+        712,
+        764,
+        828,
+        857,
+        893,
+        900,
+        905,
+        922,
+        934,
+        959,
+        965,
+        971,
+        1000,
+        1066,
+        1087,
+        1090,
+        1117,
+        1118,
+        1130,
+        1169,
+        1207,
+        1238,
+        1273,
+        1277,
+        1323,
+        1348,
+        1351,
+        1385,
+        1420,
+        1428,
+        1447,
+        1519,
+        1521,
+        1578,
+        1588,
+        1592,
+        1635,
+        1639,
+        1642,
+        1660,
+        1674,
+        1697,
+        1735,
+        1788,
+        1815,
+        1857,
+        1883,
+        1952,
+        1969,
+        1971,
+        1975,
+        1978,
+        2054,
+        2057,
+        2059,
+        2081,
+        2098,
+        2139,
+        2146,
+        2151,
+        2197,
+        2205,
+        2207,
+        2222,
+        2241,
+        2250,
+        2254,
+        2283,
+        2335,
+        2337,
+        2340,
+        2341
+      ],
+      "entries": [
+        {
+          "task_id": 28,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_tb_9",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 47,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_table_4",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 48,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_table_5",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 57,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_tb_14",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 66,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_tb_22",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 70,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_tb_5",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 71,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_tb_6",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 82,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_table_24",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 104,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_table_13",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 111,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_tb_14",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 113,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_tb_17",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 125,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_table_3",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 133,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_tb_19",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 170,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_table_12",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 246,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_table_17",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 270,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_241",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 272,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_281",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 299,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_202",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 320,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_412",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 356,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_413",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 376,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_384",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 385,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_484",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 386,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_494",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 402,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_235",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 415,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_375",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 427,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_16",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 517,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_388",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 544,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_259",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 573,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_130",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 582,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_250",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 623,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_16_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 650,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_30_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 657,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_view_0_0_100_6_10_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 712,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_view_49_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 764,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_view_66_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 828,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_view_299_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 857,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_view_308_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 893,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_319_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 900,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_322_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 905,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_325_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 922,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_view_0_0_189_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 934,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_view_333_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 959,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_358_10_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 965,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_345_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 971,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_348_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1000,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_language_19_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1066,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_language_8_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1087,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_language_43_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1090,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_language_1_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1117,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_language_34_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1118,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_language_36_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1130,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_language_48_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1169,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_language_1_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1207,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_language_9_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1238,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_language_40_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1273,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_language_41_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1277,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_language_46_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1323,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_language_47_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1348,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_language_24_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1351,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_language_27_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1385,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_15",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1420,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_19",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1428,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_36",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1447,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_10",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1519,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_17",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1521,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_19",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1578,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_46",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1588,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_7",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1592,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_14",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1635,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_22",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1639,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_26",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1642,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_29",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1660,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_6",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1674,
+          "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_30",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1697,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_view_0_0_100_0_0_initstate_0_noise_16",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1735,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_add_20",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1788,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_add_7",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1815,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_add_18",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1857,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_add_19",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1883,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_level5_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1952,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_14",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1969,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_4",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1971,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_add_8",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1975,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level1_sample3",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1978,
+          "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate_level2_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2054,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level1_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2057,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level2_sample3",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2059,
+          "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate_level3_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2081,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_add_26",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2098,
+          "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate_level3_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2139,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_41",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2146,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_49",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2151,
+          "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate_light_9",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2197,
+          "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate_light_50",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2205,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_12",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2207,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_14",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2222,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_28",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2241,
+          "name": "pick_up_the_black_bowl_in_the_top_drawer_of_the_wooden_cabinet_and_place_it_on_the_plate_light_49",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2250,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_16",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2254,
+          "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate_light_24",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2283,
+          "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate_light_21",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2335,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_33",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2337,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_36",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2340,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_43",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2341,
+          "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate_light_44",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        }
+      ]
+    },
+    "libero_object": {
+      "task_ids": [
+        0,
+        5,
+        57,
+        97,
+        114,
+        147,
+        150,
+        162,
+        177,
+        178,
+        182,
+        183,
+        209,
+        223,
+        240,
+        250,
+        294,
+        312,
+        350,
+        375,
+        390,
+        424,
+        475,
+        476,
+        520,
+        527,
+        571,
+        603,
+        607,
+        624,
+        671,
+        706,
+        709,
+        727,
+        728,
+        738,
+        743,
+        827,
+        867,
+        870,
+        904,
+        931,
+        982,
+        989,
+        1004,
+        1054,
+        1083,
+        1122,
+        1127,
+        1137,
+        1150,
+        1187,
+        1233,
+        1240,
+        1264,
+        1344,
+        1356,
+        1366,
+        1376,
+        1386,
+        1419,
+        1451,
+        1453,
+        1506,
+        1511,
+        1513,
+        1525,
+        1582,
+        1603,
+        1641,
+        1700,
+        1720,
+        1726,
+        1781,
+        1786,
+        1829,
+        1839,
+        1851,
+        1912,
+        1927,
+        1959,
+        1967,
+        2013,
+        2023,
+        2042,
+        2102,
+        2153,
+        2164,
+        2210,
+        2215,
+        2224,
+        2271,
+        2274,
+        2276,
+        2291,
+        2296,
+        2353,
+        2366,
+        2406,
+        2408,
+        2410,
+        2447,
+        2481,
+        2510,
+        2516
+      ],
+      "entries": [
+        {
+          "task_id": 0,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_table_1",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 5,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_table_15",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 57,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_table_9",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 97,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_tb_19",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 114,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_table_6",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 147,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_table_27",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 150,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_table_7",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 162,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_tb_19",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 177,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_18",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 178,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_19",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 182,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_23",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 183,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_table_25",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 209,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_tb_9",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 223,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_tb_13",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 240,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_table_27",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 250,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_71",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 294,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_112",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 312,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_332",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 350,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_293",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 375,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_164",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 390,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_334",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 424,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_295",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 475,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_416",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 476,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_426",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 520,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_457",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 527,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_108",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 571,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_219",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 603,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_70",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 607,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_110",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 624,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_280",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 671,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_view_0_0_100_4_8_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 706,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_32_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 709,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_33_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 727,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_42_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 728,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_43_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 738,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_view_0_0_136_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 743,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_view_0_0_100_8_2_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 827,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_view_75_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 867,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_view_294_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 870,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_view_296_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 904,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_view_303_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 931,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_view_0_0_175_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 982,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_view_0_0_188_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 989,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_view_330_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1004,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_view_337_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1054,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_language_33_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1083,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_language_28_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1122,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_language_36_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1127,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_language_41_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1137,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_language_5_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1150,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_language_32_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1187,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_language_37_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1233,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_language_50_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1240,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_language_11_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1264,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_language_3_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1344,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_language_42_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1356,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_language_6_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1366,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_language_17_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1376,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_language_27_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1386,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_language_39_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1419,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_28",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1451,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_14",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1453,
+          "name": "pick_up_the_cream_cheese_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_16",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1506,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_33",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1511,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_38",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1513,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_40",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1525,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_3",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1582,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_19",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1603,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_46",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1641,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_40",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1700,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_6",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1720,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_34",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1726,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_42",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1781,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_6",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1786,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1829,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_add_22",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1839,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_level1_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1851,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_level4_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1912,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_add_20",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1927,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_level1_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1959,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_add_30",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1967,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_level1_sample3",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2013,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_add_24",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2023,
+          "name": "pick_up_the_ketchup_and_place_it_in_the_basket_level2_sample3",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2042,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_add_16",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2102,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_add_29",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2153,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_add_7",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2164,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_level3_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2210,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_level2_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2215,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_level4_sample3",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2224,
+          "name": "pick_up_the_alphabet_soup_and_place_it_in_the_basket_light_12",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2271,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_18",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2274,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_20",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2276,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_22",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2291,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_36",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2296,
+          "name": "pick_up_the_bbq_sauce_and_place_it_in_the_basket_light_40",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2353,
+          "name": "pick_up_the_butter_and_place_it_in_the_basket_light_6",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2366,
+          "name": "pick_up_the_chocolate_pudding_and_place_it_in_the_basket_light_27",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2406,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_light_14",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2408,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_light_18",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2410,
+          "name": "pick_up_the_milk_and_place_it_in_the_basket_light_22",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2447,
+          "name": "pick_up_the_orange_juice_and_place_it_in_the_basket_light_28",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2481,
+          "name": "pick_up_the_salad_dressing_and_place_it_in_the_basket_light_35",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2510,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_light_30",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2516,
+          "name": "pick_up_the_tomato_sauce_and_place_it_in_the_basket_light_5",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        }
+      ]
+    },
+    "libero_goal": {
+      "task_ids": [
+        9,
+        21,
+        31,
+        34,
+        37,
+        50,
+        79,
+        131,
+        133,
+        140,
+        163,
+        182,
+        209,
+        229,
+        267,
+        296,
+        297,
+        361,
+        377,
+        380,
+        394,
+        415,
+        498,
+        508,
+        513,
+        520,
+        617,
+        644,
+        657,
+        669,
+        703,
+        751,
+        752,
+        799,
+        815,
+        851,
+        921,
+        944,
+        951,
+        966,
+        976,
+        1012,
+        1021,
+        1044,
+        1062,
+        1141,
+        1144,
+        1152,
+        1176,
+        1192,
+        1356,
+        1363,
+        1383,
+        1406,
+        1419,
+        1463,
+        1472,
+        1495,
+        1503,
+        1504,
+        1513,
+        1558,
+        1583,
+        1597,
+        1604,
+        1641,
+        1647,
+        1668,
+        1676,
+        1749,
+        1813,
+        1819,
+        1857,
+        1871,
+        1875,
+        1890,
+        1918,
+        1923,
+        1958,
+        2021,
+        2040,
+        2091,
+        2108,
+        2110,
+        2124,
+        2183,
+        2226,
+        2246,
+        2282,
+        2300,
+        2347,
+        2374,
+        2382,
+        2384,
+        2414,
+        2417,
+        2435,
+        2453,
+        2457,
+        2486,
+        2536,
+        2553,
+        2564,
+        2585,
+        2590
+      ],
+      "entries": [
+        {
+          "task_id": 9,
+          "name": "open_the_middle_drawer_of_the_cabinet_table_2",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 21,
+          "name": "open_the_middle_drawer_of_the_cabinet_tb_2",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 31,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_table_11",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 34,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_table_14",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 37,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_table_17",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 50,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_table_4",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 79,
+          "name": "push_the_plate_to_the_front_of_the_stove_table_19",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 131,
+          "name": "put_the_bowl_on_the_plate_tb_9",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 133,
+          "name": "put_the_bowl_on_the_stove_table_24",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 140,
+          "name": "put_the_bowl_on_top_of_the_cabinet_table_12",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 163,
+          "name": "put_the_cream_cheese_in_the_bowl_table_7",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 182,
+          "name": "put_the_cream_cheese_in_the_bowl_tb_9",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 209,
+          "name": "put_the_wine_bottle_on_the_rack_tb_1",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 229,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_table_1",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 267,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_tb_7",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 296,
+          "name": "open_the_middle_drawer_of_the_cabinet_view_0_0_100_0_0_initstate_221",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 297,
+          "name": "open_the_middle_drawer_of_the_cabinet_view_0_0_100_0_0_initstate_231",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 361,
+          "name": "put_the_bowl_on_the_stove_view_0_0_100_0_0_initstate_492",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 377,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_183",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 380,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_213",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 394,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_413",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 415,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_view_0_0_100_0_0_initstate_174",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 498,
+          "name": "push_the_plate_to_the_front_of_the_stove_view_0_0_100_0_0_initstate_176",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 508,
+          "name": "push_the_plate_to_the_front_of_the_stove_view_0_0_100_0_0_initstate_276",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 513,
+          "name": "push_the_plate_to_the_front_of_the_stove_view_0_0_100_0_0_initstate_326",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 520,
+          "name": "push_the_plate_to_the_front_of_the_stove_view_0_0_100_0_0_initstate_406",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 617,
+          "name": "put_the_bowl_on_the_plate_view_0_0_100_0_0_initstate_109",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 644,
+          "name": "put_the_bowl_on_the_plate_view_0_0_100_0_0_initstate_439",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 657,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_100_0_0_initstate_80",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 669,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_100_0_0_initstate_220",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 703,
+          "name": "open_the_middle_drawer_of_the_cabinet_view_8_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 751,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_6_6_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 752,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_6_10_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 799,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_view_0_0_100_8_356_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 815,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_view_53_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 851,
+          "name": "put_the_bowl_on_top_of_the_cabinet_view_61_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 921,
+          "name": "push_the_plate_to_the_front_of_the_stove_view_295_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 944,
+          "name": "put_the_cream_cheese_in_the_bowl_view_0_0_100_352_10_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 951,
+          "name": "put_the_cream_cheese_in_the_bowl_view_300_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 966,
+          "name": "put_the_cream_cheese_in_the_bowl_view_308_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 976,
+          "name": "put_the_cream_cheese_in_the_bowl_view_313_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1012,
+          "name": "turn_on_the_stove_view_323_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1021,
+          "name": "turn_on_the_stove_view_328_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1044,
+          "name": "put_the_bowl_on_the_plate_view_336_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1062,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_197_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1141,
+          "name": "open_the_middle_drawer_of_the_cabinet_language_48_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1144,
+          "name": "put_the_bowl_on_the_stove_language_1_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1152,
+          "name": "put_the_bowl_on_the_stove_language_26_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1176,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_language_17_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1192,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_language_38_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1356,
+          "name": "put_the_cream_cheese_in_the_bowl_language_23_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1363,
+          "name": "put_the_cream_cheese_in_the_bowl_language_30_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1383,
+          "name": "turn_on_the_stove_language_1_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1406,
+          "name": "turn_on_the_stove_language_30_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1419,
+          "name": "turn_on_the_stove_language_47_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1463,
+          "name": "put_the_wine_bottle_on_the_rack_language_6_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1472,
+          "name": "put_the_wine_bottle_on_the_rack_language_15_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1495,
+          "name": "put_the_wine_bottle_on_the_rack_language_38_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1503,
+          "name": "put_the_wine_bottle_on_the_rack_language_46_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1504,
+          "name": "put_the_wine_bottle_on_the_rack_language_47_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1513,
+          "name": "open_the_middle_drawer_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_6",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1558,
+          "name": "put_the_bowl_on_the_stove_view_0_0_100_0_0_initstate_0_noise_15",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1583,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_6",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1597,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_25",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1604,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_37",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1641,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_view_0_0_100_0_0_initstate_0_noise_32",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1647,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_view_0_0_100_0_0_initstate_0_noise_40",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1668,
+          "name": "put_the_bowl_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_12",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1676,
+          "name": "put_the_bowl_on_top_of_the_cabinet_view_0_0_100_0_0_initstate_0_noise_20",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1749,
+          "name": "put_the_cream_cheese_in_the_bowl_view_0_0_100_0_0_initstate_0_noise_16",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1813,
+          "name": "put_the_bowl_on_the_plate_view_0_0_100_0_0_initstate_0_noise_4",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1819,
+          "name": "put_the_bowl_on_the_plate_view_0_0_100_0_0_initstate_0_noise_13",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1857,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_100_0_0_initstate_0_noise_13",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1871,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_100_0_0_initstate_0_noise_30",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1875,
+          "name": "put_the_wine_bottle_on_the_rack_view_0_0_100_0_0_initstate_0_noise_35",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1890,
+          "name": "open_the_middle_drawer_of_the_cabinet_add_13",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1918,
+          "name": "open_the_middle_drawer_of_the_cabinet_moved_level2_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1923,
+          "name": "open_the_middle_drawer_of_the_cabinet_moved_level4_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1958,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_moved_level1_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2021,
+          "name": "push_the_plate_to_the_front_of_the_stove_moved_level5_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2040,
+          "name": "put_the_bowl_on_the_plate_add_28",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2091,
+          "name": "put_the_bowl_on_the_stove_moved_level5_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2108,
+          "name": "put_the_bowl_on_top_of_the_cabinet_add_29",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2110,
+          "name": "put_the_bowl_on_top_of_the_cabinet_moved_level1_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2124,
+          "name": "put_the_bowl_on_top_of_the_cabinet_moved_level5_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2183,
+          "name": "put_the_wine_bottle_on_the_rack_add_20",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2226,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_add_17",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2246,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_moved_level1_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2282,
+          "name": "turn_on_the_stove_add_26",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2300,
+          "name": "turn_on_the_stove_moved_level2_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2347,
+          "name": "open_the_middle_drawer_of_the_cabinet_light_48",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2374,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_light_28",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2382,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_light_35",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2384,
+          "name": "open_the_top_drawer_and_put_the_bowl_inside_light_37",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2414,
+          "name": "push_the_plate_to_the_front_of_the_stove_light_23",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2417,
+          "name": "push_the_plate_to_the_front_of_the_stove_light_27",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2435,
+          "name": "push_the_plate_to_the_front_of_the_stove_light_44",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2453,
+          "name": "put_the_bowl_on_the_plate_light_35",
+          "category": "Light Conditions",
+          "difficulty_level": 0
+        },
+        {
+          "task_id": 2457,
+          "name": "put_the_bowl_on_the_plate_light_39",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2486,
+          "name": "put_the_cream_cheese_in_the_bowl_light_15",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2536,
+          "name": "put_the_wine_bottle_on_the_rack_light_49",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2553,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_light_3",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2564,
+          "name": "put_the_wine_bottle_on_top_of_the_cabinet_light_44",
+          "category": "Light Conditions",
+          "difficulty_level": 0
+        },
+        {
+          "task_id": 2585,
+          "name": "turn_on_the_stove_light_32",
+          "category": "Light Conditions",
+          "difficulty_level": 0
+        },
+        {
+          "task_id": 2590,
+          "name": "turn_on_the_stove_light_8",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        }
+      ]
+    },
+    "libero_10": {
+      "task_ids": [
+        35,
+        60,
+        100,
+        121,
+        140,
+        147,
+        159,
+        164,
+        173,
+        174,
+        178,
+        186,
+        233,
+        246,
+        270,
+        318,
+        319,
+        364,
+        374,
+        422,
+        461,
+        483,
+        523,
+        535,
+        540,
+        578,
+        584,
+        627,
+        629,
+        663,
+        710,
+        716,
+        719,
+        728,
+        769,
+        790,
+        792,
+        817,
+        884,
+        932,
+        937,
+        982,
+        989,
+        1082,
+        1100,
+        1156,
+        1166,
+        1181,
+        1189,
+        1199,
+        1232,
+        1261,
+        1285,
+        1290,
+        1352,
+        1367,
+        1406,
+        1412,
+        1451,
+        1467,
+        1489,
+        1507,
+        1541,
+        1542,
+        1549,
+        1551,
+        1573,
+        1746,
+        1751,
+        1768,
+        1806,
+        1807,
+        1898,
+        1920,
+        1924,
+        1956,
+        1963,
+        1999,
+        2039,
+        2044,
+        2051,
+        2061,
+        2070,
+        2087,
+        2092,
+        2101,
+        2132,
+        2140,
+        2200,
+        2241,
+        2246,
+        2262,
+        2294,
+        2332,
+        2333,
+        2354,
+        2388,
+        2420,
+        2427,
+        2455,
+        2464,
+        2484,
+        2499,
+        2504,
+        2511
+      ],
+      "entries": [
+        {
+          "task_id": 35,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_table_12",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 60,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_tb_13",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 100,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_tb_16",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 121,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_table_3",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 140,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_table_24",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 147,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_table_12",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 159,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_11",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 164,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_23",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 173,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_table_9",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 174,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_1",
+          "category": "Background Textures",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 178,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_13",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 186,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_tb_21",
+          "category": "Background Textures",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 233,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_tb_5",
+          "category": "Background Textures",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 246,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_table_21",
+          "category": "Background Textures",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 270,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_tb_4",
+          "category": "Background Textures",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 318,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_371",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 319,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_381",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 364,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_492",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 374,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_123",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 422,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_0_0_initstate_174",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 461,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_155",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 483,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_view_0_0_100_0_0_initstate_405",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 523,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_486",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 535,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_127",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 540,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_187",
+          "category": "Robot Initial States",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 578,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_208",
+          "category": "Robot Initial States",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 584,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_268",
+          "category": "Robot Initial States",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 627,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_379",
+          "category": "Robot Initial States",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 629,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_view_0_0_100_0_0_initstate_399",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 663,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_320",
+          "category": "Robot Initial States",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 710,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_17_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 716,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_21_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 719,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_22_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 728,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_28_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 769,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_39_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 790,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_8_2_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 792,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_0_0_100_8_6_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 817,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_view_55_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 884,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_159_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 932,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_352_6_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 937,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_352_356_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 982,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_354_10_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 989,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_315_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1082,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_346_0_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1100,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_359_15_100_0_0_initstate_0",
+          "category": "Camera Viewpoints",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1156,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_language_27_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1166,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_language_49_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1181,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_18_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1189,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_28_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1199,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_language_40_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1232,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_language_26_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1261,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_8_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1285,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_37_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1290,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_language_43_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1352,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_30_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1367,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_language_46_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1406,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_language_44_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1412,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_language_1_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1451,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_language_10_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1467,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_language_29_view_0_0_100_0_0_initstate_0",
+          "category": "Language Instructions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1489,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_7",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1507,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_view_0_0_100_0_0_initstate_0_noise_27",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1541,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_16",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1542,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_17",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1549,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_29",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1551,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_view_0_0_100_0_0_initstate_0_noise_35",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1573,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_view_0_0_100_0_0_initstate_0_noise_11",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1746,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_41",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1751,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_view_0_0_100_0_0_initstate_0_noise_46",
+          "category": "Sensor Noise",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 1768,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_view_0_0_100_0_0_initstate_0_noise_15",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1806,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_11",
+          "category": "Sensor Noise",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 1807,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_view_0_0_100_0_0_initstate_0_noise_12",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1898,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_15",
+          "category": "Sensor Noise",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1920,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_37",
+          "category": "Sensor Noise",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1924,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_view_0_0_100_0_0_initstate_0_noise_41",
+          "category": "Sensor Noise",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 1956,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_level5_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 1963,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_add_17",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 1999,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_add_6",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2039,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_level4_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2044,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_level5_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2051,
+          "name": "LIVING_ROOM_SCENE1_put_both_the_alphabet_soup_and_the_cream_cheese_box_in_the_basket_level3_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2061,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_11",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2070,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_add_23",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2087,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level4_sample2",
+          "category": "Objects Layout",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2092,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_alphabet_soup_and_the_tomato_sauce_in_the_basket_level5_sample4",
+          "category": "Objects Layout",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2101,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_add_21",
+          "category": "Objects Layout",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2132,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_17",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2140,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_add_25",
+          "category": "Objects Layout",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2200,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_add_12",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2241,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_level5_sample1",
+          "category": "Objects Layout",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2246,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_10",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2262,
+          "name": "KITCHEN_SCENE3_turn_on_the_stove_and_put_the_moka_pot_on_it_light_27",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2294,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_16",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2332,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_6",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        },
+        {
+          "task_id": 2333,
+          "name": "KITCHEN_SCENE4_put_the_black_bowl_in_the_bottom_drawer_of_the_cabinet_and_close_it_light_7",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2354,
+          "name": "KITCHEN_SCENE6_put_the_yellow_and_white_mug_in_the_microwave_and_close_it_light_31",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2388,
+          "name": "KITCHEN_SCENE8_put_both_moka_pots_on_the_stove_light_34",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2420,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_21",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2427,
+          "name": "LIVING_ROOM_SCENE2_put_both_the_cream_cheese_box_and_the_butter_in_the_basket_light_46",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2455,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_36",
+          "category": "Light Conditions",
+          "difficulty_level": 4
+        },
+        {
+          "task_id": 2464,
+          "name": "LIVING_ROOM_SCENE5_put_the_white_mug_on_the_left_plate_and_put_the_yellow_and_white_mug_on_the_right_plate_light_6",
+          "category": "Light Conditions",
+          "difficulty_level": 1
+        },
+        {
+          "task_id": 2484,
+          "name": "LIVING_ROOM_SCENE6_put_the_white_mug_on_the_plate_and_put_the_chocolate_pudding_to_the_right_of_the_plate_light_36",
+          "category": "Light Conditions",
+          "difficulty_level": 5
+        },
+        {
+          "task_id": 2499,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_12",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2504,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_20",
+          "category": "Light Conditions",
+          "difficulty_level": 2
+        },
+        {
+          "task_id": 2511,
+          "name": "STUDY_SCENE1_pick_up_the_book_and_place_it_in_the_back_compartment_of_the_caddy_light_30",
+          "category": "Light Conditions",
+          "difficulty_level": 3
+        }
+      ]
+    }
+  },
+  "total_variants": 420
+}
