@@ -1,0 +1,122 @@
+[
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "state",
+    "num_envs": 64,
+    "n_steps": 150,
+    "wall_s": 5.136,
+    "fps": 1869.2,
+    "avg_power_w": 74.5,
+    "max_power_w": 75.4,
+    "avg_gpu_util_pct": 78.8,
+    "vram_gb": 1.66
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "state",
+    "num_envs": 128,
+    "n_steps": 150,
+    "wall_s": 5.691,
+    "fps": 3373.7,
+    "avg_power_w": 75.6,
+    "max_power_w": 76.8,
+    "avg_gpu_util_pct": 84.4,
+    "vram_gb": 1.72
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "state",
+    "num_envs": 256,
+    "n_steps": 150,
+    "wall_s": 5.888,
+    "fps": 6521.7,
+    "avg_power_w": 76.1,
+    "max_power_w": 77.1,
+    "avg_gpu_util_pct": 85.2,
+    "vram_gb": 1.72
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "state",
+    "num_envs": 512,
+    "n_steps": 150,
+    "wall_s": 6.55,
+    "fps": 11725.9,
+    "avg_power_w": 75.6,
+    "max_power_w": 79.5,
+    "avg_gpu_util_pct": 85.6,
+    "vram_gb": 1.85
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "state",
+    "num_envs": 1024,
+    "n_steps": 150,
+    "wall_s": 7.716,
+    "fps": 19907.8,
+    "avg_power_w": 78.1,
+    "max_power_w": 82.4,
+    "avg_gpu_util_pct": 86.0,
+    "vram_gb": 1.97
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "rgb",
+    "num_envs": 64,
+    "n_steps": 150,
+    "wall_s": 6.067,
+    "fps": 1582.3,
+    "avg_power_w": 85.0,
+    "max_power_w": 95.2,
+    "avg_gpu_util_pct": 87.0,
+    "vram_gb": 1.9
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "rgb",
+    "num_envs": 128,
+    "n_steps": 150,
+    "wall_s": 6.765,
+    "fps": 2838.1,
+    "avg_power_w": 98.1,
+    "max_power_w": 111.7,
+    "avg_gpu_util_pct": 87.8,
+    "vram_gb": 1.99
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "rgb",
+    "num_envs": 256,
+    "n_steps": 150,
+    "wall_s": 8.803,
+    "fps": 4362.4,
+    "avg_power_w": 95.9,
+    "max_power_w": 124.3,
+    "avg_gpu_util_pct": 90.0,
+    "vram_gb": 2.21
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "rgb",
+    "num_envs": 512,
+    "n_steps": 150,
+    "wall_s": 13.05,
+    "fps": 5885.2,
+    "avg_power_w": 99.8,
+    "max_power_w": 131.9,
+    "avg_gpu_util_pct": 90.6,
+    "vram_gb": 2.38
+  },
+  {
+    "env_id": "PickCube-v1",
+    "obs_mode": "rgb",
+    "num_envs": 1024,
+    "n_steps": 150,
+    "wall_s": 19.793,
+    "fps": 7760.4,
+    "avg_power_w": 146.1,
+    "max_power_w": 153.8,
+    "avg_gpu_util_pct": 92.8,
+    "vram_gb": 3.14
+  }
+]

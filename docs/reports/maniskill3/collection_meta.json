@@ -1,0 +1,8 @@
+{
+  "env_id": "PickCube-v1",
+  "teacher_mode": "state_teacher_to_rgb_distill",
+  "img_size": 128,
+  "episodes_saved": 120,
+  "wall_s": 12.12,
+  "episodes_per_sec": 9.9
+}

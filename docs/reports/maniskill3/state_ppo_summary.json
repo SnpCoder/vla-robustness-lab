@@ -1,0 +1,14 @@
+{
+  "env_id": "PickCube-v1",
+  "control_mode": "pd_ee_delta_pos",
+  "num_envs": 2048,
+  "total_timesteps": 4997120,
+  "wall_s": 237.3,
+  "avg_sps": 21056.2,
+  "best_train_success_once_pct": 92.53,
+  "best_train_success_at_end_pct": 11.08,
+  "final_train_success_once_pct": 92.53,
+  "final_train_success_at_end_pct": 11.08,
+  "deterministic_eval_16env_success_once_pct": 100.0,
+  "deterministic_eval_16env_success_at_end_pct": 100.0
+}
